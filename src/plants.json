@@ -1,0 +1,128 @@
+[
+  {
+    "id": "snake-plant",
+    "name": "Snake Plant",
+    "category": "Indoor foliage",
+    "description": "Upright, sword-shaped leaves with bands of green.",
+    "price": 15
+  },
+  {
+    "id": "spider-plant",
+    "name": "Spider Plant",
+    "category": "Indoor foliage",
+    "description": "Arching ribbons of green and cream foliage.",
+    "price": 12
+  },
+  {
+    "id": "peace-lily",
+    "name": "Peace Lily",
+    "category": "Indoor foliage",
+    "description": "Glossy leaves frame elegant white spathes.",
+    "price": 18
+  },
+  {
+    "id": "boston-fern",
+    "name": "Boston Fern",
+    "category": "Indoor foliage",
+    "description": "Soft, feathery fronds spill over the pot.",
+    "price": 20
+  },
+  {
+    "id": "rubber-plant",
+    "name": "Rubber Plant",
+    "category": "Indoor foliage",
+    "description": "Broad, waxy leaves with a deep green sheen.",
+    "price": 17
+  },
+  {
+    "id": "zz-plant",
+    "name": "Zz Plant",
+    "category": "Indoor foliage",
+    "description": "Shiny oval leaflets line sturdy upright stems.",
+    "price": 24
+  },
+  {
+    "id": "rosemary",
+    "name": "Rosemary",
+    "category": "Kitchen herbs",
+    "description": "A woody herb with fragrant, needle-like leaves.",
+    "price": 9
+  },
+  {
+    "id": "mint",
+    "name": "Mint",
+    "category": "Kitchen herbs",
+    "description": "Bright green leaves with a cool, fresh scent.",
+    "price": 8
+  },
+  {
+    "id": "lemon-balm",
+    "name": "Lemon Balm",
+    "category": "Kitchen herbs",
+    "description": "Soft, textured leaves release a lemon fragrance.",
+    "price": 10
+  },
+  {
+    "id": "oregano",
+    "name": "Oregano",
+    "category": "Kitchen herbs",
+    "description": "Small aromatic leaves on branching stems.",
+    "price": 8
+  },
+  {
+    "id": "basil",
+    "name": "Basil",
+    "category": "Kitchen herbs",
+    "description": "Tender leaves for a sunny kitchen windowsill.",
+    "price": 9
+  },
+  {
+    "id": "peppermint",
+    "name": "Peppermint",
+    "category": "Kitchen herbs",
+    "description": "Pointed leaves with a crisp menthol aroma.",
+    "price": 10
+  },
+  {
+    "id": "lavender",
+    "name": "Lavender",
+    "category": "Flowering plants",
+    "description": "Slender purple flower spikes with a floral scent.",
+    "price": 14
+  },
+  {
+    "id": "jasmine",
+    "name": "Jasmine",
+    "category": "Flowering plants",
+    "description": "Delicate star-shaped blooms with a sweet fragrance.",
+    "price": 18
+  },
+  {
+    "id": "hyacinth",
+    "name": "Hyacinth",
+    "category": "Flowering plants",
+    "description": "Dense clusters of flowers on upright stems.",
+    "price": 12
+  },
+  {
+    "id": "marigold",
+    "name": "Marigold",
+    "category": "Flowering plants",
+    "description": "Ruffled flowers in warm shades of gold.",
+    "price": 11
+  },
+  {
+    "id": "echinacea",
+    "name": "Echinacea",
+    "category": "Flowering plants",
+    "description": "Daisy-like petals surround a prominent central cone.",
+    "price": 16
+  },
+  {
+    "id": "calendula",
+    "name": "Calendula",
+    "category": "Flowering plants",
+    "description": "Sunny, layered petals surround a golden center.",
+    "price": 12
+  }
+]
